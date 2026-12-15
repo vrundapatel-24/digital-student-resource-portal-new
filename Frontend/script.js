@@ -4,7 +4,7 @@
    CONFIGURATION
 ===================================================== */
 
-const API_BASE = https://dsro-backend-new.onrender.com;
+const API_BASE = "https://dsro-backend-new.onrender.com/api";
 
 /* =====================================================
    PERSONAL MY STUDY STORAGE
