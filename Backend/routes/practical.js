@@ -8,7 +8,7 @@ const PRACTICAL_FOLDER = path.join(
     __dirname,
     "..",
     "demo-files",
-    "practicals"
+    "Practicals"
 );
 
 // List practical files
